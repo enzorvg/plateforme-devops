@@ -5,8 +5,8 @@ resources:
   - ../../base
 images:
   - name: api
-    newName: api
-    newTag: initial
+    newName: ghcr.io/enzorvg/plateforme-devops
+    newTag: c1becbf4
 replicas:
   - name: api
     count: 2
