@@ -2,11 +2,11 @@ apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 namespace: dev
 resources:
-  - ../../base
+- ../../base
 images:
-  - name: api
-    newName: api
-    newTag: initial
+- name: api
+  newName: ghcr.io/enzorvg/plateforme-devops
+  newTag: c1becbf4
 replicas:
-  - name: api
-    count: 1
+- count: 1
+  name: api
